@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>💘 Valentine?</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #ffe6f0;
+      padding-top: 50px;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      margin: 10px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 id="question">Hey you 👀</h1>
+  <p id="text">Ready for a quick question?</p>
+
+  <button onclick="next()">Yes</button>
+
+  <script>
+    let step = 0;
+    function next() {
+      step++;
+      if (step === 1) {
+        document.getElementById("question").innerText = "Do you like surprises? 🎁";
+      } else if (step === 2) {
+        document.getElementById("question").innerText = "Do you like me? 😳";
+      } else if (step === 3) {
+        document.getElementById("question").innerText = "Will you be my Valentine? 💖";
+        document.querySelector("button").innerText = "YES ❤️";
+      } else {
+        document.body.innerHTML = "<h1>YAY!! 💕 See you on Valentine’s 😘</h1>";
+      }
+    }
+  </script>
+
+</body>
+</html>
